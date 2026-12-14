@@ -1,15 +1,17 @@
-# Swatch Wipe Look · Pantone 色卡配方与 Prompt 手册
+# Swatch Wipe Look · Pantone 色卡配方与 Prompt 手册（默认 4 图单轮批量出齐）
 
-## 1. 推荐色卡组合预设
+> **批量出图格式要求**：调用生图模型前，必须先一次性完整输出全部 4 条独立色系 Prompt（图1~图4），随后单轮批量出齐 4 张不同颜色图（**1 条 Prompt 严格只出 1 张，绝不对单个颜色重复出 4 张**）。若使用单次固定出 4 张的组图模型（如 Seedream 5.0 组图），须把 4 种不同色系写入同一组图指令（图1=抹茶绿；图2=树莓红；图3=冰川蓝；图4=摩卡棕），严禁重复输出同一色系。
 
-### 预设 A：高质感穿搭五色测评（通用默认）
+## 1. 推荐 4 色组合预设（单轮一次批量出 4 图）
+
+### 预设 A：高质感穿搭四色测评（通用默认）
 | label | code | color | 视觉重绘描述 `{COLOR_SPEC}` |
 | :--- | :--- | :--- | :--- |
 | `抹茶绿` | `MATCHA · 16-0228` | `#7A9B68` | cozy sage matcha-green knit crewneck sweater, fresh peach-nude natural makeup, subtle crisp botanical-green ambient lighting |
 | `树莓红` | `BERRY · 18-1754` | `#B82948` | rich vibrant raspberry-berry red knit cashmere sweater, flattering translucent berry-rose lip tint, warm romantic crimson ambient glow |
-| `冰川蓝` | `GLACIER · 14-4214` | `#6FA4D8` | soft powdery glacier-blue knit mohair sweater, luminous cool twilight tones brightening the complexion |
-| `香芋紫` | `LAVENDER · 16-3815` | `#9E82C6` | soft pastel lavender-lilac knit sweater, delicate rose-lilac cheek & lip tint, dreamy subtle violet evening glow |
+| `冰川蓝` | `GLACIER · 14-4214` | `#5A93D1` | soft powdery glacier-blue knit mohair sweater, luminous cool twilight tones brightening the complexion |
 | `摩卡棕` | `MOCHA · 19-1118` | `#6E4735` | luxurious deep espresso-mocha brown fine cashmere sweater, chic Maillard warm-cinnamon lip tone, golden-amber film color grading |
+*(可选替换色：`香芋紫` `LAVENDER · 16-3815` `#9E82C6` / `曜石黑` `OBSIDIAN · 19-4005` `#24272F`)*
 
 ### 预设 B：四季个人色彩诊断（4 色）
 - `春季暖亮` (`SPRING · 14-1045`, `#F2A65A`)：奶油杏橘色上衣 + 暖蜜桃元气妆 + 明媚暖阳感
